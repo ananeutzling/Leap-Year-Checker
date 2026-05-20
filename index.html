@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leap Year Checker</title>
+  </head>
+  <body>
+    <p>Leap Year Checker</p>
+    <p>ver console</p>
+
+    <p>Insira um ano e veja se ele é um Leap Year</p>
+    <input type="text" id="resposta" placeholder="Ano" />
+
+    <button onclick="verificadorDeAno()">Enviar</button>
+    <p id="mensagem"></p>
+
+    <script>
+      function verificadorDeAno() {
+        let ano = document.getElementById("resposta").value;
+
+        if (ano % 4 === 0 && ano % 100 !== 0) {
+            document.getElementById("mensagem").innerHTML = "Seu ano  é um Leap Year";
+        } else if (ano % 400 === 0) {
+            document.getElementById("mensagem").innerHTML = "Seu ano  é um Leap Year";
+        } else {
+            document.getElementById("mensagem").innerHTML = "Seu ano não é um Leap Year";
+        }
+
+        for (let i = 2000; i <= 3000; i++) {
+          if (i % 4 === 0 && i % 100 !== 0) {
+            console.log(i);
+          } else if (i % 400 === 0) {
+            console.log(i);
+          }
+        }
+      }
+
+
+    </script>
+  </body>
+</html>
